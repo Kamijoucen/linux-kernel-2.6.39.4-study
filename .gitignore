@@ -1,0 +1,17 @@
+*.o
+*.ko
+*.mod.c
+*.mod
+*.cmd
+*.order
+*.symvers
+.tmp_versions/
+vmlinux
+System.map
+Module.markers
+modules.builtin
+.config
+.config.old
+include/config/
+include/generated/
+arch/*/include/generated/
